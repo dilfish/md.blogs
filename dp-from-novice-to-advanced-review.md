@@ -2,6 +2,7 @@
 title: "动态规划从新手到高级笔记"
 date: 2021-09-01T16:33:29+08:00
 draft: false
+math: true
 ---
 
 
