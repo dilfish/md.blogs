@@ -2,15 +2,8 @@
 title: "长期国债的价格和利率的关系"
 date: 2026-12-25T11:00:00+08:00
 draft: false
+math: true
 ---
-
-<script>
-window.MathJax = {
-  tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] },
-  svg: { fontCache: 'global' }
-};
-</script>
-<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
 
 最近常听到一种说法：利率下降，长期国债上涨；利率上升，长期国债下跌。这个判断并不只是经验规律，它可以从一条很简单的公式直接推出。更有意思的是，这条公式经过一次泰勒展开，就自然产生了金融里非常重要的两个概念：久期和凸性。
 
