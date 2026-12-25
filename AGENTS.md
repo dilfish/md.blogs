@@ -11,6 +11,7 @@
 - 不要删除站点 `config.toml` 顶部的 `ignoreFiles` 行，它把 `README.md` / `AGENTS.md` 排除在 Hugo 内容之外
 - 顶层配置（如 `ignoreFiles`）必须写在所有 `[...]` 表头之前，写在 `[params]` 后面会失效
 - 文章 front matter 固定 `title` / `date` / `draft` 三项
+- 文章的 `date` 必须使用创建或发布时的当前正常时间，不得为了排序、测试或其他原因填写未来时间。Hugo 默认不会生成日期晚于当前时间的文章；新增文章后应先检查日期，再执行构建。
 
 ## 发布流程
 
